@@ -8,7 +8,7 @@ An AI-powered web application that matches resumes to job descriptions using a l
 
 | Login | Resume Upload | Job | History |
 |-------|--------------|--------------|---------|
-| ![Login](docs/screenshots/login.Png) | ![Upload](docs/screenshots/upload.Png) | ![Result](docs/screenshots/job.Png) | ![History](docs/screenshots/history.Png) |
+| ![Login](docs/screenshots/login.PNG) | ![Upload](docs/screenshots/upload.PNG) | ![Result](docs/screenshots/job.PNG) | ![History](docs/screenshots/history.PNG) |
 
 ---
 
